@@ -1,0 +1,37 @@
+Entities:
+User:
+UUID
+name
+hashedPassword
+<Ticket> tickets booked
+
+Ticket:
+TicketId
+UUID
+Source
+Destination
+dateOfTravel
+Train
+
+Train:
+TrainId
+TrainNumber
+departTime
+ArrivedTime
+seats
+
+
+
+
+
+Services:
+userBookingService:
+loginUser(User user)
+signUp(User user)
+fetchBookings(User user)
+cancelBooking(User user)
+bookTicket(String startStation, String endStation)
+
+trainService:
+searchTrain(String startStation, String endStation)
+getSeatsAvailable(Train train)
